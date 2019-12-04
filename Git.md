@@ -40,6 +40,8 @@ git commit -m ".gitignore is now working"
 ### remote 
 https://help.github.com/en/github/using-git/managing-remote-repositories
 
+https://www.educative.io/edpresso/how-to-delete-remote-branches-in-git
+
 add
 * `git remote`
 * `git remote add name`
