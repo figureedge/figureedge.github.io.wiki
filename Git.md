@@ -58,11 +58,11 @@ https://www.educative.io/edpresso/how-to-delete-remote-branches-in-git
 
 add
 * `git remote`
-* `git remote add name`
+* `git remote add origin https://github.com/figureedge/REPO-NAME.git`
 * `git remote -v`
 
 remove
-* `git remote rm name`
+* `git remote rm origin`
 
 
 
