@@ -15,9 +15,23 @@ git push -u origin master
 
 ## Create in GitHub and then pull back to Git
 
-1. Create in GitHub 
-2. Pull back to local server 
+1. Create a repository in GitHub 
+2. Setup remote, `git remote add origin https://github.com/figureedge/REPO-NAME.git`
+3. Pull back to local server, `git pull`
+4. If there is already some files in GitHub, then you need `git pull --allow-unrelated-histories`
  
+or
+
+1. Have a duplicate copy from GitHub, `git clone` which will create a repository folder for you
+2. Get started to work on local 
+3. Whenever you're ready
+
+```
+git commit -m "first commit"
+git remote add origin https://github.com/figureedge/REPO-NAME.git
+git push -u origin master
+```
+
 ## Git
 
 Compare to Git Bash, VS Code provides more intuitive GUI 
