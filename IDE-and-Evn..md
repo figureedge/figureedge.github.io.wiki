@@ -1,4 +1,4 @@
-## VSCode
+## VSCode switching between editor and terminal 
 
 While there are a lot of modal toggles and navigation shortcuts for VS Code, there isn't one specifically for "move from editor to terminal, and back again". However you can compose the two steps by overloading the `key` and using the `when` [clause](https://code.visualstudio.com/docs/getstarted/keybindings#_when-clause-contexts).
 
@@ -25,12 +25,22 @@ After adding above entries
 ```
 With these shortcuts I will focus between the editor and the Integrated Terminal using the same keystroke.
 
+## Interpreter selection 
+There are multiple ways to start a terminal or shell, ex. PowerShell, or other shells pointing to pre-loaded interpreter 
+* Read–eval–print loop (REPL) `ctrl + shift + p`
+* Activate interpreter named py37 `conda activate py37`
+* Exit interpreter `exit()`
+* Switch to interpreter name base `conda activate base`
+
+
 ## Anaconda 
+Bug - 2020 64 bit (32 bit not problem) does not work to win10 64 bit 
 ### Stable versions
 * Anaconda3-2019.10-Windows-x86
 * Anaconda3-2019.10-Windows-x86_64
 
 ## Nvidia cuda toolkit
+Stick to 10.1 cuda and 10.2 not test yet. 
 * cuda_10.1.243_win10_network
 
 ## Machine learning frameworks 
