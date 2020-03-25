@@ -64,6 +64,11 @@ conda create -n tf-gpu tensorflow-gpu
 conda activate tf-gpu
 ```
 
+Or
+```
+conda install -c anaconda tensorflow-gpu
+```
+
 ## Python packages 
 numpy install for example 
 
