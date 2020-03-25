@@ -13,7 +13,7 @@ git remote add origin https://github.com/figureedge/REPO-NAME.git
 git push -u origin master
 ```
 
-## Create in GitHub and then pull back to Git
+## Create in GitHub and then pull back from Git
 
 1. Create a repository in GitHub 
 2. Setup remote, `git remote add origin https://github.com/figureedge/REPO-NAME.git`
