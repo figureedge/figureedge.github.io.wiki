@@ -17,7 +17,7 @@ git push -u origin master
 
 1. Create a repository in GitHub 
 2. Setup remote, `git remote add origin https://github.com/figureedge/REPO-NAME.git`
-3. Pull back to local server, `git pull`
+3. Pull back to local server, `git pull origin master`
 4. If there is already some files in GitHub, then you need `git pull --allow-unrelated-histories`
  
 or
