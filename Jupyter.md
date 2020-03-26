@@ -1,5 +1,8 @@
 ## Jupyter notebook 
 
+### magic commands / functions in iPython 
+
+Can only run on Jupyter notebook or colab. VSCode interactive window cannot properly interpret magic functions because they are not python command. 
 
 
 ## Google colab 
