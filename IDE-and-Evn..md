@@ -69,6 +69,11 @@ Or
 conda install -c anaconda tensorflow-gpu
 ```
 
+Or
+```
+conda install tensorflow-gpu
+```
+
 ## Python packages 
 numpy install for example 
 
