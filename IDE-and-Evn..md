@@ -36,6 +36,7 @@ There are multiple ways to start a terminal or shell, ex. PowerShell, or other s
 ## Anaconda 
 Use for creating env only - all the packages including `ipython` are installed by `pip`, `conda`, or `conda-forge`
  
+Don't install Jupyter Notebook which will crash the VSCode interpreter!!
 
  
 ### Stable versions
