@@ -1,4 +1,6 @@
-### TensorFlow 
+[TensorFlow with multiple GPUs](https://jhui.github.io/2017/03/07/TensorFlow-GPU/)
+
+### TensorFlow installation 
 To install the current release of CPU-only TensorFlow, recommended for beginners:
 ```
 conda create -n tf tensorflow
