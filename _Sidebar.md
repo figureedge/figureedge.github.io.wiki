@@ -1,6 +1,7 @@
 IDEs 
 * [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
   * [VSCode](https://github.com/figureedge/figureedge.github.io/wiki/VSCode)
+  * [VSCode Refs](https://github.com/figureedge/figureedge.github.io/wiki/VSCode-Refs)
   * [Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
   * [RStudio]
   * [Sublime text 3]
