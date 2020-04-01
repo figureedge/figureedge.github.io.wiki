@@ -1,3 +1,7 @@
+https://code.visualstudio.com/docs
+
+https://code.visualstudio.com/docs/languages/markdown
+
 ## VSCode switching between editor and terminal 
 
 While there are a lot of modal toggles and navigation shortcuts for VS Code, there isn't one specifically for "move from editor to terminal, and back again". However you can compose the two steps by overloading the `key` and using the `when` [clause](https://code.visualstudio.com/docs/getstarted/keybindings#_when-clause-contexts).
