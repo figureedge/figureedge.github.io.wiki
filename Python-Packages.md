@@ -1,6 +1,5 @@
 
-## Python packages 
-numpy install for example 
+## Numpy install for example 
 
 ### pip
 ```
@@ -14,7 +13,7 @@ conda install numpy
 conda install -c anaconda numpy
 ```
 
-### Some suggested packages
+## Some suggested packages
 * PASS NumPy installed
 * PASS SciPy installed
 * PASS matplotlib installed
