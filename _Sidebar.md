@@ -1,12 +1,17 @@
-[IDE and Evnironment](https://github.com/figureedge/figureedge.github.io/wiki/IDE-and-Evnironment)
+IDE and Evnironment
 
 
+* [VSCode](https://github.com/figureedge/figureedge.github.io/wiki/VSCode)
 * [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
+* [Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
 * [Nvidia](https://github.com/figureedge/figureedge.github.io/wiki/Nvidia)
 
-[Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
+* [Git](https://github.com/figureedge/figureedge.github.io/wiki/Git)
 
-[Google Colab](https://github.com/figureedge/figureedge.github.io/wiki/Google-Colab)
+Online Console 
+* [Google Colab](https://github.com/figureedge/figureedge.github.io/wiki/Google-Colab)
+* [AWS]()
+* [Azure Databricks]()
 
+Machine Learning Frameworks
 
-[Git](https://github.com/figureedge/figureedge.github.io/wiki/Git)
