@@ -1,4 +1,10 @@
+
+[GPU support](https://www.tensorflow.org/install/gpu)
+
+[Use a GPU](https://www.tensorflow.org/guide/gpu)
+
 [TensorFlow with multiple GPUs](https://jhui.github.io/2017/03/07/TensorFlow-GPU/)
+
 
 ### TensorFlow installation 
 To install the current release of CPU-only TensorFlow, recommended for beginners:
