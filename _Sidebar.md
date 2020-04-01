@@ -14,6 +14,6 @@ Online Console
 * [AWS]
 * [Azure Databricks]
 
-Machine Learning Frameworks
+ML Frameworks
 * [TensorFlow](https://github.com/figureedge/figureedge.github.io/wiki/TensorFlow)
 * [PyTorch](https://github.com/figureedge/figureedge.github.io/wiki/PyTorch)
