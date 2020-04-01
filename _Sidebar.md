@@ -1,4 +1,4 @@
-IDE and Evnironment
+IDEs 
 * [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
   * [VSCode](https://github.com/figureedge/figureedge.github.io/wiki/VSCode)
   * [Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
@@ -9,7 +9,7 @@ IDE and Evnironment
 Version Management
 * [Git](https://github.com/figureedge/figureedge.github.io/wiki/Git)
 
-Online Console 
+Online Consoles 
 * [Google Colab](https://github.com/figureedge/figureedge.github.io/wiki/Google-Colab)
 * [AWS]
 * [Azure Databricks]
