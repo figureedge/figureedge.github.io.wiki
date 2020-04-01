@@ -8,6 +8,7 @@ IDEs
 
 Version Management
 * [Git](https://github.com/figureedge/figureedge.github.io/wiki/Git)
+* [Git Refs](https://github.com/figureedge/figureedge.github.io/wiki/Git-Refs)
 
 Online Consoles 
 * [Google Colab](https://github.com/figureedge/figureedge.github.io/wiki/Google-Colab)
