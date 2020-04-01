@@ -1,21 +1,3 @@
-# 123123
-* [1]
-* [2]
-* [3]
 
-## Git
-* [1]
-* [2]
-* [3]
-
-### soso
-* [1]
-* [2]
-* [3]
-
-
-## Env
-
-## TensorFlow
-
-## PyTorch
+## [IDE-and-Evn.](https://github.com/figureedge/figureedge.github.io/wiki/IDE-and-Evn.)
+* [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
