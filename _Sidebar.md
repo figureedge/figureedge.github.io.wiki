@@ -1,9 +1,12 @@
+[IDE and Evnironment](https://github.com/figureedge/figureedge.github.io/wiki/IDE-and-Evnironment)
 
-[IDE-and-Evn.](https://github.com/figureedge/figureedge.github.io/wiki/IDE-and-Evn.)
+
 * [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
 * [Nvidia](https://github.com/figureedge/figureedge.github.io/wiki/Nvidia)
-* [Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
 
-[Google Colab]()
+[Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
+
+[Google Colab](https://github.com/figureedge/figureedge.github.io/wiki/Google-Colab)
 
 
+[Git](https://github.com/figureedge/figureedge.github.io/wiki/Git)
