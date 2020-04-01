@@ -5,7 +5,10 @@ IDEs
   * [VSCode](https://github.com/figureedge/figureedge.github.io/wiki/VSCode)
   * [Jupyter](https://github.com/figureedge/figureedge.github.io/wiki/Jupyter)
   * [RStudio]
-  * [Sublime text 3]
+* [PyCharm]
+* [Sublime text 3]
+
+Cuda and Drivers
 * [Nvidia](https://github.com/figureedge/figureedge.github.io/wiki/Nvidia)
 
 Version Management
@@ -20,3 +23,5 @@ Online Consoles
 ML Frameworks
 * [TensorFlow](https://github.com/figureedge/figureedge.github.io/wiki/TensorFlow)
 * [PyTorch](https://github.com/figureedge/figureedge.github.io/wiki/PyTorch)
+* [Python Packages](https://github.com/figureedge/figureedge.github.io/wiki/Python-Packages)
+
