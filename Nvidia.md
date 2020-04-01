@@ -8,6 +8,3 @@ Move on to 10.2
 
 Setup and deployment are two things. If the GPU usage is low even when increasing the batch size then probably cuda toolkits, drivers and TensorRT are not properly installed. 
 
-[GPU support](https://www.tensorflow.org/install/gpu)
-
-[Use a GPU](https://www.tensorflow.org/guide/gpu)
