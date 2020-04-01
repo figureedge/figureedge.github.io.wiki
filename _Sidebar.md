@@ -1,5 +1,3 @@
-[Home](https://github.com/figureedge/figureedge.github.io/wiki)
-
 IDEs 
 * [Anaconda](https://github.com/figureedge/figureedge.github.io/wiki/Anaconda)
   * [VSCode](https://github.com/figureedge/figureedge.github.io/wiki/VSCode)
