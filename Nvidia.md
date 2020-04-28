@@ -6,7 +6,6 @@ Move on to 10.2
 * 442.50-quadro-desktop-notebook-win10-64bit-international-whql
 * 442.74-quadro-desktop-notebook-win10-64bit-international-whql
 * 442.92-quadro-desktop-notebook-win10-64bit-international-whql
-
 * cuda_10.2.89_441.22_win10
 * cudnn-10.2-windows10-x64-v7.6.5.32
 * TensorRT-7.0.0.11.Windows10.x86_64.cuda-10.2.cudnn7.6
