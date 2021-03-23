@@ -33,6 +33,6 @@ With these shortcuts I will focus between the editor and the Integrated Terminal
 There are multiple ways to start a terminal or shell, ex. PowerShell, or other shells pointing to pre-loaded interpreter 
 * Read–eval–print loop (REPL) `ctrl + shift + p`
 * Activate interpreter named py37 `conda activate py37`
-* Exit interpreter `exit()` or 'quit()' or Ctrl-Z plus Return
+* Exit interpreter `exit()` or `quit()` or `Ctrl-Z plus Return`
 * Switch to interpreter name base `conda activate base`
 
